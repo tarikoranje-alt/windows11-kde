@@ -1,0 +1,3 @@
+#!/bin/bash
+# ic SÜRÜM KOMUT…: kutunun içinde, kullanıcı olarak
+v=$1; shift; exec podman exec -u 1000 k$v "$@"

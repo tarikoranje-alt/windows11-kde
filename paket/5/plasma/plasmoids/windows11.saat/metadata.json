@@ -1,0 +1,25 @@
+{
+ "KPackageStructure": "Plasma/Applet",
+ "KPlugin": {
+  "Authors": [
+   {
+    "Name": "tarikoranje-alt"
+   }
+  ],
+  "Category": "Windows and Tasks",
+  "Description": "Windows 11 Clock",
+  "Description[tr]": "Windows 11 Saat",
+  "EnabledByDefault": true,
+  "Icon": "preferences-system-time",
+  "Id": "windows11.saat",
+  "Name": "Windows 11 Clock",
+  "Name[tr]": "Windows 11 Saat",
+  "Version": "1.0",
+  "ServiceTypes": [
+   "Plasma/Applet"
+  ]
+ },
+ "X-Plasma-API": "declarativeappletscript",
+ "X-Plasma-MainScript": "ui/main.qml",
+ "X-Plasma-Provides": []
+}

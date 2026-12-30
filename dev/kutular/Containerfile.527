@@ -1,0 +1,3 @@
+FROM docker.io/library/ubuntu:24.04
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get -qq update && apt-get -qq -y --no-install-recommends install plasma-desktop plasma-workspace-wayland kwin-wayland plasma-nm plasma-pa powerdevil bluedevil dolphin konsole kate kcalc systemsettings plasma-systemmonitor kde-spectacle dbus libgl1-mesa-dri language-pack-tr language-pack-kde-tr procps fontconfig fonts-noto-core breeze-icon-theme breeze qdbus-qt5 qml python3-pyqt5 python3-pil curl xwayland kde-cli-tools python3-dbusmock python3-gi pipewire pipewire-pulse wireplumber pulseaudio-utils kdialog libnotify-bin libglib2.0-bin >/dev/null && rm -rf /var/lib/apt/lists/* /var/cache/apt/*

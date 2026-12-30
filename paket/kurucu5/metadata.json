@@ -1,0 +1,15 @@
+{
+ "KPackageStructure": "Plasma/Applet",
+ "KPlugin": {
+  "Id": "windows11.kurucu",
+  "Name": "Windows 11 setup",
+  "Name[tr]": "Windows 11 kurulumu",
+  "Icon": "system-software-install",
+  "Version": "1.0",
+  "ServiceTypes": [
+   "Plasma/Applet"
+  ]
+ },
+ "X-Plasma-API": "declarativeappletscript",
+ "X-Plasma-MainScript": "ui/main.qml"
+}

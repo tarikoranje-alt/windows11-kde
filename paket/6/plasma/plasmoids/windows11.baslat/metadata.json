@@ -1,0 +1,25 @@
+{
+ "KPackageStructure": "Plasma/Applet",
+ "KPlugin": {
+  "Authors": [
+   {
+    "Name": "tarikoranje-alt"
+   }
+  ],
+  "Category": "Windows and Tasks",
+  "Description": "Windows 11 Start",
+  "Description[tr]": "Windows 11 Başlat",
+  "EnabledByDefault": true,
+  "Icon": "start-here-kde",
+  "Id": "windows11.baslat",
+  "Name": "Windows 11 Start",
+  "Name[tr]": "Windows 11 Başlat",
+  "Version": "1.0"
+ },
+ "X-Plasma-API": "declarativeappletscript",
+ "X-Plasma-MainScript": "ui/main.qml",
+ "X-Plasma-Provides": [
+  "org.kde.plasma.launchermenu"
+ ],
+ "X-Plasma-API-Minimum-Version": "6.0"
+}

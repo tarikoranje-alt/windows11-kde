@@ -1,0 +1,19 @@
+{
+ "KPackageStructure": "Plasma/LookAndFeel",
+ "KPlugin": {
+  "Authors": [
+   {
+    "Name": "tarikoranje-alt"
+   }
+  ],
+  "Category": "",
+  "Description": "Windows 11 look for KDE Plasma",
+  "Description[tr]": "KDE Plasma için Windows 11 görünümü",
+  "Id": "windows11.acik",
+  "Name": "Windows 11",
+  "Version": "1.0"
+ },
+ "Keywords": "Desktop;Workspace;Appearance;Look and Feel;",
+ "X-Plasma-APIVersion": "2",
+ "X-Plasma-MainScript": "defaults"
+}

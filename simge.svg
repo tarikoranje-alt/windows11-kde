@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="z" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1d4a"/><stop offset="1" stop-color="#061029"/></linearGradient>
+    <linearGradient id="y" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5cc3ff"/><stop offset="1" stop-color="#0a4be0"/></linearGradient>
+    <clipPath id="k"><rect x="16" y="34" width="224" height="188" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#k)">
+    <rect x="16" y="34" width="224" height="188" fill="url(#z)"/>
+    <g transform="translate(128 146)" fill="url(#y)" stroke="#0a3fc4" stroke-width="2">
+      <path id="p" d="M0 0C-34-22-34-74 0-92 34-74 34-22 0 0Z" transform="rotate(-80)"/>
+      <path d="M0 0C-34-22-34-74 0-92 34-74 34-22 0 0Z" transform="rotate(80)"/>
+      <path d="M0 0C-34-22-34-74 0-92 34-74 34-22 0 0Z" transform="rotate(-42)"/>
+      <path d="M0 0C-34-22-34-74 0-92 34-74 34-22 0 0Z" transform="rotate(42)"/>
+      <path d="M0 0C-34-22-34-74 0-92 34-74 34-22 0 0Z"/>
+      <path d="M0 14C-26-4-26-44 0-60 26-44 26-4 0 14Z" transform="rotate(-24)"/>
+      <path d="M0 14C-26-4-26-44 0-60 26-44 26-4 0 14Z" transform="rotate(24)"/>
+    </g>
+    <rect x="16" y="184" width="224" height="38" fill="#eef3fb"/>
+    <rect x="72" y="194" width="18" height="18" rx="4" fill="#0a63d8"/>
+    <rect x="98" y="194" width="18" height="18" rx="4" fill="#f7b928"/>
+    <rect x="124" y="194" width="18" height="18" rx="4" fill="#2aa7e8"/>
+    <rect x="150" y="194" width="18" height="18" rx="4" fill="#7b8aa3"/>
+  </g>
+</svg>

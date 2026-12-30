@@ -1,0 +1,42 @@
+[Icon Theme]
+Name=Windows 11 Dark
+Comment=Windows 11 look for KDE Plasma
+Inherits=breeze-dark,breeze,Adwaita,hicolor
+Example=folder
+FollowsColorScheme=true
+Directories=scalable/places,scalable/mimetypes,scalable/devices,scalable/apps,symbolic/status
+
+[scalable/places]
+Context=Places
+Size=48
+MinSize=8
+MaxSize=512
+Type=Scalable
+
+[scalable/mimetypes]
+Context=MimeTypes
+Size=48
+MinSize=8
+MaxSize=512
+Type=Scalable
+
+[scalable/devices]
+Context=Devices
+Size=48
+MinSize=8
+MaxSize=512
+Type=Scalable
+
+[scalable/apps]
+Context=Applications
+Size=48
+MinSize=8
+MaxSize=512
+Type=Scalable
+
+[symbolic/status]
+Context=Status
+Size=16
+MinSize=8
+MaxSize=512
+Type=Scalable

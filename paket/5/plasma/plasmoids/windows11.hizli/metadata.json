@@ -1,0 +1,25 @@
+{
+ "KPackageStructure": "Plasma/Applet",
+ "KPlugin": {
+  "Authors": [
+   {
+    "Name": "tarikoranje-alt"
+   }
+  ],
+  "Category": "Windows and Tasks",
+  "Description": "Windows 11 Quick Settings",
+  "Description[tr]": "Windows 11 Hızlı Ayarlar",
+  "EnabledByDefault": true,
+  "Icon": "configure",
+  "Id": "windows11.hizli",
+  "Name": "Windows 11 Quick Settings",
+  "Name[tr]": "Windows 11 Hızlı Ayarlar",
+  "Version": "1.0",
+  "ServiceTypes": [
+   "Plasma/Applet"
+  ]
+ },
+ "X-Plasma-API": "declarativeappletscript",
+ "X-Plasma-MainScript": "ui/main.qml",
+ "X-Plasma-Provides": []
+}
