@@ -1,0 +1,22 @@
+{
+ "KPackageStructure": "KWin/Effect",
+ "KPlugin": {
+  "Authors": [
+   {
+    "Name": "tarikoranje-alt"
+   }
+  ],
+  "Category": "Tools",
+  "Description": "Windows 11 Task View",
+  "Description[tr]": "Windows 11 Görev Görünümü",
+  "EnabledByDefault": false,
+  "Icon": "preferences-system-windows",
+  "Id": "windows11_gorev",
+  "License": "GPL",
+  "Name": "Windows 11 Task View",
+  "Name[tr]": "Windows 11 Görev Görünümü",
+  "Version": "1.1"
+ },
+ "X-Plasma-API": "declarativescript",
+ "X-Plasma-MainScript": "ui/main.qml"
+}

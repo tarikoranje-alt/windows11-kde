@@ -9,7 +9,7 @@ case $1 in
 basla)
   "$0" dur; rm -f /tmp/run/wayland-* /tmp/run/bus; find /tmp/run -name 'p*' -maxdepth 1 -exec rm -r {} + 2>/dev/null
   dbus-daemon --session --address="$DBUS_SESSION_BUS_ADDRESS" --fork
-  setsid kwin_wayland --virtual --width ${2:-1536} --height ${3:-960} $([ "$V" = 527 ] || echo --xwayland) --no-lockscreen --socket wayland-0 > /tmp/kwin.log 2>&1 < /dev/null &
+  setsid kwin_wayland --virtual ${EKRAN:+--output-count $EKRAN} --width ${2:-1536} --height ${3:-960} $([ "$V" = 527 ] || echo --xwayland) --no-lockscreen --socket wayland-0 > /tmp/kwin.log 2>&1 < /dev/null &
   for i in $(seq 40); do [ -S /tmp/run/wayland-0 ] && break; sleep .2; done
   dbus-update-activation-environment --all 2>/dev/null
   [ -x /usr/bin/kbuildsycoca6 ] && kbuildsycoca6 >/dev/null 2>&1 || kbuildsycoca5 >/dev/null 2>&1

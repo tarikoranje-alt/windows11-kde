@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """KWin'in sahte girdi arayüzüyle (org_kde_kwin_fake_input) fare ve klavye. Wayland'i doğrudan konuşur, kitaplık istemez.
-girdi.py tik X Y [sol|sag|orta] | cift X Y | git X Y | surukle X Y X2 Y2 | teker X Y MIKTAR | tus KOD[+KOD...] ... | yaz METIN"""
+girdi.py tik X Y [sol|sag|orta] | cift X Y | git X Y | surukle X Y X2 Y2 [X3 Y3…] | teker X Y MIKTAR | tus KOD[+KOD...] ... | yaz METIN"""
 import os, socket, struct, sys, time
 
 s = socket.socket(socket.AF_UNIX)
@@ -46,7 +46,7 @@ git = lambda x, y: (yolla(4, 9, f(float(x)) + f(float(y))), time.sleep(.05))
 bas = lambda d, v: (yolla(4, 2, u(DUGME[d]) + u(v)), time.sleep(.04))
 TUS = dict(zip('1234567890-=', range(2, 14))) | dict(zip('qwertyuiop[]', range(16, 28))) | dict(zip("asdfghjkl;'", range(30, 41))) | \
     dict(zip('zxcvbnm,./', range(44, 54))) | {' ': 57, 'esc': 1, 'enter': 28, 'tab': 15, 'sil': 14, 'super': 125, 'ctrl': 29, 'shift': 42, 'alt': 56,
-    'asagi': 108, 'yukari': 103, 'sol': 105, 'sag': 106, 'f4': 62, 'del': 111}
+    'asagi': 108, 'yukari': 103, 'sol': 105, 'sag': 106, 'f4': 62, 'del': 111, 'home': 102, 'pause': 119, 'space': 57, 'virgul': 51}
 
 
 def tus(k):
@@ -66,9 +66,12 @@ elif k in ('tik', 'cift'):
     for _ in range(2 if k == 'cift' else 1):
         bas(d, 1); bas(d, 0)
 elif k == 'surukle':
-    git(*a[:2]); bas('sol', 1)
-    for i in range(1, 16):
-        git(float(a[0]) + (float(a[2]) - float(a[0])) * i / 15, float(a[1]) + (float(a[3]) - float(a[1])) * i / 15)
+    n = [(float(a[i]), float(a[i + 1])) for i in range(0, len(a), 2)]
+    git(*n[0]); bas('sol', 1)
+    for (x, y), (x2, y2) in zip(n, n[1:]):
+        for i in range(1, 16):
+            git(x + (x2 - x) * i / 15, y + (y2 - y) * i / 15)
+        time.sleep(.15 if len(n) > 2 else 0)
     bas('sol', 0)
 elif k == 'teker':
     git(*a[:2]); yolla(4, 3, u(0) + f(float(a[2])))

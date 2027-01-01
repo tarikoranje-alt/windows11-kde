@@ -12,6 +12,7 @@ Item {
 
     Renk { id: r }
     Komut { id: komut }
+    Istek { deger: plasmoid.configuration.istek; onGeldi: pencere.degistir() }
 
     // Her parça ayrı yüklenir: bir sürümde bir modül yoksa yalnız o parça gizlenir
     Loader { id: agL; source: "Ag.qml" }

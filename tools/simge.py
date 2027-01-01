@@ -4,6 +4,11 @@ C = 'fill="none" stroke="#000" stroke-width="1.15" stroke-linecap="round" stroke
 F = 'fill="#000"'
 S = {
     'ara': f'<circle cx="6.8" cy="6.8" r="4.6" {C}/><path d="M10.2 10.2L14 14" {C}/>',
+    'arti': f'<path d="M8 2.500v11M2.500 8h11" {C}/>',
+    'geri-sil': f'<path d="M5.500 3.500h8a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-8L1.500 8zM7.500 6l4 4M11.500 6l-4 4" {C}/>',
+    'tik': f'<path d="M2.500 8.500l3.500 3.500 7.500-8" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+    'yukari': f'<path d="M8 13.500v-11M3.500 7L8 2.500 12.500 7" {C}/>',
+    'asagi': f'<path d="M8 2.500v11M3.500 9L8 13.500 12.500 9" {C}/>',
     'ok-sag': f'<path d="M5 2l6 6-6 6" fill="none" stroke="#000" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>',
     'ucgen': f'<path d="M8 3.500L14 12.500H2z" {F} stroke="#000" stroke-linejoin="round"/>',
     'ac': f'<path d="M6.500 3H4A1.500 1.500 0 0 0 2.500 4.500v7.500A1.500 1.500 0 0 0 4 13.500h7.500A1.500 1.500 0 0 0 13 12V9.500M9 2.500h4.500V7M13.300 2.700L7.500 8.500" {C}/>',

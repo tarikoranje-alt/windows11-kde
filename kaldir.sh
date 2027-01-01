@@ -1,11 +1,14 @@
 #!/bin/bash
 # Windows 11 görünümünü kaldırır, KDE'yi kurulumdan önceki düzenine döndürür.
 . "$(dirname "$(readlink -f "$0")")/ortak.sh"
+. "$EV/kisayol.sh"
+. "$EV/uygulama.sh"
 [ -f "$EV/kuruldu" ] || [ -f "$EV/yedek/tamam" ] || dur "Windows 11 görünümü kurulu değil." "The Windows 11 look is not installed."
 A=$(cat "$EV/ana" 2>/dev/null); [ -n "$A" ] || { A=$(plasma_surumu); A=${A%%.*}; }
 araclar "$A"
 soyle "Kaldırılıyor…" "Removing…"
 Y="$EV/yedek"
+kwin_parca kaldir; kisayol_geri; uygulama_geri
 kabuk_dur
 for f in plasma-org.kde.plasma.desktop-appletsrc plasmashellrc; do [ -f "$Y/$f" ] && cat "$Y/$f" > "$AYAR/$f"; done
 while IFS=$'\t' read -r f g k d; do

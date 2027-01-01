@@ -18,8 +18,21 @@ Item {
     }
     Renk { id: r }
     Komut { id: komut }
+    Istek { deger: plasmoid.configuration.istek; onGeldi: pencere.degistir() }
     Loader { id: bL; source: "Bildirim.qml" }
     readonly property var bildirim: bL.item
+    // odak oturumu: süre boyunca bildirimler susar, panel kapalıyken de sayar
+    property int odakDk: 30
+    property double odakBitis: 0
+    property int odakKalan: 0
+    property bool odakSusturdu: false
+    function odak(ac) {
+        if (ac) { odakKalan = odakDk * 60; odakBitis = Date.now() + odakDk * 60000; odakSusturdu = !!bildirim && !bildirim.sessiz } else odakBitis = 0
+        if (odakSusturdu && bildirim && bildirim.sessiz !== ac) bildirim.sus()
+        if (!ac) odakSusturdu = false
+    }
+    Timer { running: kok.odakBitis > 0; repeat: true; interval: 500; onTriggered: { kok.odakKalan = Math.max(0, Math.ceil((kok.odakBitis - Date.now()) / 1000)); if (kok.odakKalan <= 0) { kok.odak(false)
+        komut.calistir("sleep .5; notify-send -a 'Windows 11' -i chronometer '" + r.c("Odak oturumu bitti", "Focus session finished") + "'") } } }
     Connections { target: plasmoid; function onActivated() { pencere.degistir() } }
 
     Pencere {

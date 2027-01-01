@@ -11,6 +11,7 @@ for (var i = 0; i < eski.length; i++) {
     }
 }
 if (!sabit) sabit = "applications:systemsettings.desktop,preferred://filemanager,preferred://browser"
+var ekran = eski.length ? Math.max(0, eski[0].screen) : 0      // kabuk yeni açıldıysa -1 dönebiliyor
 for (var i = eski.length - 1; i >= 0; i--) eski[i].remove()
 var p = new Panel
 p.location = "bottom"
@@ -19,6 +20,7 @@ try { p.floating = false } catch (e) {}
 try { p.lengthMode = "fill" } catch (e) {}
 try { p.hiding = "none" } catch (e) {}
 function bosluk() { var b = p.addWidget("org.kde.plasma.panelspacer"); b.currentConfigGroup = ["General"]; b.writeConfig("expanding", true) }
+p.addWidget("windows11.widget")
 bosluk()
 var b = p.addWidget("windows11.baslat")
 b.globalShortcut = "Alt+F1"
@@ -42,4 +44,25 @@ if (c) {
     c.writeConfig("hiddenItems", gizli)
     c.reloadConfig()
 }
+// öteki ekranlar: Windows'taki gibi Başlat ve o ekranın uygulamaları
+// Plasma 5'te betik çubuğun ekranını seçemiyor
+for (var e = 0; parseInt(applicationVersion) >= 6 && e < screenCount; e++) {
+    if (e === p.screen) continue
+    var q = new Panel
+    q.screen = e; q.location = "bottom"; q.height = 48
+    try { q.floating = false } catch (x) {}
+    try { q.lengthMode = "fill" } catch (x) {}
+    try { q.hiding = "none" } catch (x) {}
+    var bos = function () { var b = q.addWidget("org.kde.plasma.panelspacer"); b.currentConfigGroup = ["General"]; b.writeConfig("expanding", true) }
+    bos()
+    q.addWidget("windows11.baslat")
+    var u = q.addWidget("org.kde.plasma.icontasks")
+    u.currentConfigGroup = ["General"]
+    u.writeConfig("launchers", sabit.split(","))
+    u.writeConfig("fill", false); u.writeConfig("iconSpacing", 0); u.writeConfig("maxStripes", 1); u.writeConfig("showOnlyCurrentScreen", true)
+    bos()
+    q.addWidget("windows11.saat")
+}
 print("tamam " + p.id)
+// Plasma 5 yeni çubuğu başka ekrana koyabiliyor; ekranı install.sh, kabuk kapalıyken ayar dosyasına yazar
+if (parseInt(applicationVersion) < 6 && screenCount > 1) print("EKRAN " + p.id + " " + ekran)

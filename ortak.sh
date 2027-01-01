@@ -8,7 +8,8 @@ soyle() { if [ -n "$TR" ]; then echo "$1"; else echo "$2"; fi; }
 dur() { soyle "$1" "$2" >&2; exit 1; }
 # kurulan her şey (hepsinin adı bize ait; başkasının dosyasına dokunulmaz)
 PARCALAR="plasma/desktoptheme/windows11 plasma/look-and-feel/windows11.acik plasma/look-and-feel/windows11.koyu
-plasma/plasmoids/windows11.baslat plasma/plasmoids/windows11.hizli plasma/plasmoids/windows11.saat
+plasma/plasmoids/windows11.baslat plasma/plasmoids/windows11.hizli plasma/plasmoids/windows11.saat plasma/plasmoids/windows11.widget
+kwin/scripts/windows11_kisayol kwin/scripts/windows11_yasla kwin/effects/windows11_gorev
 aurorae/themes/Windows11-Acik aurorae/themes/Windows11-Koyu icons/Windows11 icons/Windows11-Koyu
 wallpapers/Windows11 wallpapers/Windows11-Koyu color-schemes/Windows11Acik.colors color-schemes/Windows11Koyu.colors fonts/Selawik"
 parca_sil() { rm -rf "${VERI:?}/${1:?}"; }

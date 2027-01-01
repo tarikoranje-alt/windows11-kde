@@ -1,4 +1,5 @@
 import QtQuick 2.15
+import "Ceviri.js" as Ceviri
 
 // Sistemin renk şemasına göre açık/koyu Windows 11 renkleri
 Item {
@@ -19,5 +20,6 @@ Item {
     readonly property color menu: koyu ? "#2c2c2c" : "#f9f9f9"
     readonly property string font: "Selawik"
     readonly property bool tr: Qt.locale().name.indexOf("tr") === 0
-    function c(turkce, ingilizce) { return tr ? turkce : ingilizce }
+    readonly property string dil: Qt.locale().name.substring(0, 2)
+    function c(turkce, ingilizce) { return Ceviri.cevir(dil, turkce, ingilizce) }
 }

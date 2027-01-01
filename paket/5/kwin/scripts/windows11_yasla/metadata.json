@@ -1,0 +1,22 @@
+{
+ "KPackageStructure": "KWin/Script",
+ "KPlugin": {
+  "Authors": [
+   {
+    "Name": "tarikoranje-alt"
+   }
+  ],
+  "Category": "Tools",
+  "Description": "Windows 11 snap layouts",
+  "Description[tr]": "Windows 11 yaslama düzenleri",
+  "EnabledByDefault": false,
+  "Icon": "preferences-system-windows",
+  "Id": "windows11_yasla",
+  "License": "GPL",
+  "Name": "Windows 11 snap layouts",
+  "Name[tr]": "Windows 11 yaslama düzenleri",
+  "Version": "1.1"
+ },
+ "X-Plasma-API": "declarativescript",
+ "X-Plasma-MainScript": "ui/main.qml"
+}

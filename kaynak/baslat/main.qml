@@ -24,6 +24,30 @@ PlasmoidItem { //6
 
     Renk { id: r }
     Komut { id: komut }
+    Istek {
+        deger: Plasmoid.configuration.istek //6
+        deger: plasmoid.configuration.istek //5
+        onGeldi: function (is) {
+            if (is === "ara") kok.ac(true)
+            else if (is === "x") kok.xAc()
+            else if (is === "gorev") komut.calistir("plasma-systemmonitor || ksysguard")
+            else if (kok.sayfalar[is]) kok.ayarAc(kok.sayfalar[is])
+        }
+    }
+    readonly property var sayfalar: ({ erisim: "kcm_access", ekran: "kcm_kscreen", hakkinda: "kcm_about-distro", ses: "kcm_pulseaudio" })
+    function ayarAc(s) { komut.calistir(s ? "systemsettings " + s + " || systemsettings5 " + s : "systemsettings || systemsettings5") }
+    function xAc() { if (cubukSatiri) xMenu.bagliX = Math.max(0, cubukSatiri.mapToGlobal(0, 0).x - ekran.x - 60); xMenu.degistir() }
+
+    // Win+X ya da Başlat'a sağ tık
+    Pencere {
+        id: xMenu
+        ekran: kok.ekran
+        cubuk: pencere.cubuk
+        gen: 268
+        yuk: hizliBag.implicitHeight
+        onAcildi: hizliBag.hazirla()
+        icerik: HizliBag { id: hizliBag; anchors.fill: parent; renk: r; komut: komut; kok: kok; onKapat: xMenu.kapat(); onAraAc: kok.ac(true) }
+    }
 
     Pencere {
         id: pencere
@@ -59,6 +83,7 @@ PlasmoidItem { //6
                 Layout.preferredWidth: 44; Layout.fillHeight: true
                 renk: r; cubukta: true; ad: r.c("Başlat", "Start"); secili: pencere.visible && !menu.aramaAcik
                 onTikla: kok.ac(false)
+                onSagTikla: kok.xAc()
                 Image { anchors.centerIn: parent; width: 24; height: 24; sourceSize: Qt.size(72, 72); source: "../resimler/basla.svg"; scale: parent.basildi ? 0.82 : 1; Behavior on scale { NumberAnimation { duration: 120 } } }
             }
             Rectangle {
@@ -83,7 +108,8 @@ PlasmoidItem { //6
             Tus {
                 Layout.preferredWidth: 44; Layout.fillHeight: true
                 renk: r; cubukta: true; ad: r.c("Görev Görünümü", "Task View")
-                onTikla: komut.kwinKisayol("Overview")
+                onTikla: komut.kwinKisayol("Overview") //5
+                onTikla: komut.kwinKisayol("Windows 11: Task View") //6
                 Image { anchors.centerIn: parent; width: 24; height: 24; sourceSize: Qt.size(72, 72); source: "../resimler/gorev-gorunumu.svg" }
             }
         }

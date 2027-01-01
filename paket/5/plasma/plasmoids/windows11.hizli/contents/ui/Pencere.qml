@@ -7,6 +7,8 @@ PlasmaCore.Dialog {
     property rect ekran
     property int cubuk: 48
     property bool sagda: false
+    property bool solda: false
+    property real bagliX: -1      // >= 0: pencerenin sol kenarı ekranın bu noktasında
     property int gen: 600
     property int yuk: 600
     property alias icerik: kap.data
@@ -33,7 +35,7 @@ PlasmaCore.Dialog {
     }
     function yerles() {
         var g = mainItem.width + margins.left + margins.right, y = mainItem.height + margins.top + margins.bottom
-        x = sagda ? ekran.x + ekran.width - g - bosY : ekran.x + Math.round((ekran.width - g) / 2)
+        x = bagliX >= 0 ? ekran.x + Math.min(bagliX, ekran.width - g - bosY) : solda ? ekran.x + bosY : sagda ? ekran.x + ekran.width - g - bosY : ekran.x + Math.round((ekran.width - g) / 2)
         this.y = ekran.y + ekran.height - cubuk - y - bosY
     }
     onWidthChanged: yerles()

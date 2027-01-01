@@ -18,8 +18,8 @@ tik 1236 706; bak "Gece ışığı kapat" "$(oku --file kwinrc --group NightColo
 tik 1452 706; y=$(oku --file plasmanotifyrc --group DoNotDisturb --key Until); bak "Rahatsız etmeyin aç" "${y:0:4}" "$(($(date +%Y)+1))"
 tik 1452 706; y=$(oku --file plasmanotifyrc --group DoNotDisturb --key Until); bak "Rahatsız etmeyin kapat" "$([ "${y:0:4}" = "$(($(date +%Y)+1))" ] && echo acik || echo kapali)" kapali
 ses() { pactl get-sink-volume @DEFAULT_SINK@ | grep -oE '[0-9]+%' | head -1 | tr -d %; }
-tik 1361 826; s=$(ses); bak "Ses sürgüsü ortada" "$([ "$s" -ge 45 ] && [ "$s" -le 55 ] && echo oldu || echo $s)" oldu
-$I surukle 1361 826 1440 826; sleep .4; s=$(ses); bak "Ses sürükle" "$([ "$s" -ge 74 ] && [ "$s" -le 90 ] && echo oldu || echo $s)" oldu
+tik 1343 826; s=$(ses); bak "Ses sürgüsü ortada" "$([ "$s" -ge 45 ] && [ "$s" -le 55 ] && echo oldu || echo $s)" oldu
+$I surukle 1343 826 1408 826; sleep .4; s=$(ses); bak "Ses sürükle" "$([ "$s" -ge 74 ] && [ "$s" -le 90 ] && echo oldu || echo $s)" oldu
 tik 1205 826; bak "Sessize al" "$(LC_ALL=C pactl get-sink-mute @DEFAULT_SINK@)" "Mute: yes"
 tik 1205 826; bak "Sesi aç" "$(LC_ALL=C pactl get-sink-mute @DEFAULT_SINK@)" "Mute: no"
 tik 1440 782; bak "Parlaklık sürgüsü" "$(grep -c setBrightnessSilent /tmp/sahte-parlak.log | sed 's/[1-9].*/oldu/')" oldu

@@ -12,7 +12,7 @@ Item {
     property date secili: new Date()
     readonly property var bugun: kok.simdi
     readonly property int ilkGun: Qt.locale().firstDayOfWeek % 7
-    readonly property int takvimYuk: acik ? 372 : 48
+    readonly property int takvimYuk: (acik ? 372 : 48) + 50
     signal kapat()
     focus: true
     Keys.onEscapePressed: kapat()
@@ -59,8 +59,22 @@ Item {
         Yazi { x: 16; y: 1; height: 47; text: { var s = t.bugun.toLocaleDateString(Qt.locale(), t.renk.tr ? "d MMMM dddd" : "dddd, MMMM d"); return s.charAt(0).toUpperCase() + s.slice(1) } color: t.renk.yazi }
         Tus { anchors.right: parent.right; anchors.rightMargin: 10; y: 10; width: 30; height: 28; renk: t.renk; color: uzerinde ? t.renk.uzeri : t.renk.kart; border.width: 1; border.color: t.renk.cizgi; ad: t.acik ? t.renk.c("Takvimi daralt", "Collapse") : t.renk.c("Takvimi genişlet", "Expand"); onTikla: t.acik = !t.acik
             Kirigami.Icon { anchors.centerIn: parent; width: 10; height: 10; rotation: t.acik ? 90 : -90; source: Qt.resolvedUrl("../resimler/ok-sag.svg"); isMask: true; color: t.renk.yazi } }
+        // ——— odak oturumu ———
         Item {
-            visible: t.acik; y: 48; width: parent.width; height: parent.height - 48
+            y: parent.height - 50; width: parent.width; height: 50
+            readonly property bool suruyor: t.kok.odakBitis > 0
+            Rectangle { x: -8; width: parent.width + 16; height: 1; color: t.renk.cizgi }
+            Row { x: 10; y: 9; spacing: 2; visible: !parent.suruyor
+                Tus { width: 32; height: 32; renk: t.renk; ad: t.renk.c("Azalt", "Less"); onTikla: t.kok.odakDk = Math.max(5, t.kok.odakDk - (t.kok.odakDk > 30 ? 15 : 5)); Rectangle { anchors.centerIn: parent; width: 11; height: 1.4; color: t.renk.yazi } }
+                Yazi { width: 58; height: 32; horizontalAlignment: Text.AlignHCenter; text: t.kok.odakDk + t.renk.c(" dk", " min"); color: t.renk.yazi }
+                Tus { width: 32; height: 32; renk: t.renk; ad: t.renk.c("Artır", "More"); onTikla: t.kok.odakDk = Math.min(240, t.kok.odakDk + (t.kok.odakDk >= 30 ? 15 : 5)); Kirigami.Icon { anchors.centerIn: parent; width: 13; height: 13; source: Qt.resolvedUrl("../resimler/arti.svg"); isMask: true; color: t.renk.yazi } } }
+            Yazi { x: 20; y: 9; height: 32; visible: parent.suruyor; color: t.renk.yazi
+                text: t.renk.c("Odaklanıyor", "Focusing") + "  " + Math.floor(t.kok.odakKalan / 60) + ":" + ("0" + t.kok.odakKalan % 60).slice(-2) }
+            Tus { anchors.right: parent.right; anchors.rightMargin: 14; y: 9; width: odY.implicitWidth + 26; height: 32; renk: t.renk; color: uzerinde ? t.renk.uzeri : t.renk.kart; border.width: 1; border.color: t.renk.cizgi; ad: odY.text; onTikla: t.kok.odak(!parent.suruyor)
+                Yazi { id: odY; anchors.centerIn: parent; text: t.kok.odakBitis > 0 ? t.renk.c("Bitir", "End") : t.renk.c("Odaklan", "Focus"); color: t.renk.yazi } }
+        }
+        Item {
+            visible: t.acik; y: 48; width: parent.width; height: parent.height - 98
             Rectangle { x: -8; width: parent.width + 16; height: 1; color: t.renk.cizgi }
             Yazi { x: 20; y: 8; height: 34; kalin: true; text: { var s = new Date(t.yil, t.ay, 1).toLocaleDateString(Qt.locale(), "MMMM yyyy"); return s.charAt(0).toUpperCase() + s.slice(1) } color: t.renk.yazi }
             Row {

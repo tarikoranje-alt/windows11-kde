@@ -1,0 +1,23 @@
+{
+ "KPackageStructure": "Plasma/Applet",
+ "KPlugin": {
+  "Authors": [
+   {
+    "Name": "tarikoranje-alt"
+   }
+  ],
+  "Category": "Windows and Tasks",
+  "Description": "Windows 11 Widgets",
+  "Description[tr]": "Windows 11 Widget Paneli",
+  "EnabledByDefault": true,
+  "Icon": "weather-few-clouds",
+  "Id": "windows11.widget",
+  "Name": "Windows 11 Widgets",
+  "Name[tr]": "Windows 11 Widget Paneli",
+  "Version": "1.1"
+ },
+ "X-Plasma-API": "declarativeappletscript",
+ "X-Plasma-MainScript": "ui/main.qml",
+ "X-Plasma-Provides": [],
+ "X-Plasma-API-Minimum-Version": "6.0"
+}

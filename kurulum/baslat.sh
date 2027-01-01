@@ -12,7 +12,7 @@ N=$(grep -anm1 '^__YUK__$' "$K" | cut -d: -f1)
 if [ -n "$N" ]; then
     tail -n +$((N + 1)) "$K" | tar -xz -C "$D" 2>/dev/null || { goster "Dosya eksik inmiş, yeniden indir." "The download is incomplete, please download it again."; exit 1; }
 else
-    B=$(dirname "$K")/..; cp -r "$B"/{paket,kurulum,duzen.js,gorunum.sh,install.sh,kaldir.sh,ortak.sh} "$D/"
+    B=$(dirname "$K")/..; cp -r "$B"/{paket,kurulum,duzen.js,gorunum.sh,install.sh,kaldir.sh,ortak.sh,kisayol.sh,uygulama.sh} "$D/"
 fi
 V=$(. "$D/ortak.sh"; plasma_surumu 2>/dev/null)
 [ -n "$V" ] || { goster "KDE Plasma bulunamadı. Bu görünüm yalnız KDE masaüstünde çalışır." "KDE Plasma was not found. This look only works on the KDE desktop."; exit 1; }

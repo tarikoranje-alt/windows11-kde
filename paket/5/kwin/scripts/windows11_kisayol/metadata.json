@@ -1,0 +1,22 @@
+{
+ "KPackageStructure": "KWin/Script",
+ "KPlugin": {
+  "Authors": [
+   {
+    "Name": "tarikoranje-alt"
+   }
+  ],
+  "Category": "Tools",
+  "Description": "Windows 11 shortcuts",
+  "Description[tr]": "Windows 11 kısayolları",
+  "EnabledByDefault": false,
+  "Icon": "preferences-system-windows",
+  "Id": "windows11_kisayol",
+  "License": "GPL",
+  "Name": "Windows 11 shortcuts",
+  "Name[tr]": "Windows 11 kısayolları",
+  "Version": "1.1"
+ },
+ "X-Plasma-API": "javascript",
+ "X-Plasma-MainScript": "code/main.js"
+}

@@ -1,0 +1,81 @@
+Uygulama, ayar ve belge arayın|Search for apps, settings and documents|Nach Apps, Einstellungen und Dokumenten suchen|Apps, instellingen en documenten zoeken|Rechercher des applications, paramètres et documents|Buscar aplicaciones, configuración y documentos|Procurar aplicações, definições e documentos
+Tümü|All|Alle|Alle|Toutes|Todas|Todas
+Önerilen|Recommended|Empfohlen|Aanbevolen|Nos recommandations|Recomendado|Recomendado
+Kullandıkça son açtıklarınız ve yeni uygulamalarınız burada görünür.|The more you use your device, the more your recent files and apps will show here.|Je mehr du dein Gerät nutzt, desto mehr letzte Dateien und Apps erscheinen hier.|Hoe meer je je apparaat gebruikt, hoe meer recente bestanden en apps hier verschijnen.|Plus vous utilisez votre appareil, plus vos fichiers et applications récents apparaîtront ici.|Cuanto más uses el dispositivo, más archivos y aplicaciones recientes aparecerán aquí.|Quanto mais usar o dispositivo, mais ficheiros e aplicações recentes aparecerão aqui.
+Son kullanılan|Recently used|Zuletzt verwendet|Onlangs gebruikt|Récemment utilisé|Usado recientemente|Usado recentemente
+Sonuç bulunamadı|No results found|Keine Ergebnisse gefunden|Geen resultaten gevonden|Aucun résultat|No se encontraron resultados|Nenhum resultado encontrado
+Başlangıç'tan kaldır|Unpin from Start|Von „Start“ lösen|Van Start losmaken|Détacher de Démarrer|Desanclar de Inicio|Desafixar de Iniciar
+Başlangıç'a sabitle|Pin to Start|An „Start“ anheften|Aan Start vastmaken|Épingler à Démarrer|Anclar a Inicio|Afixar em Iniciar
+Kaldır ya da yönet|Uninstall or manage|Deinstallieren oder verwalten|Verwijderen of beheren|Désinstaller ou gérer|Desinstalar o administrar|Desinstalar ou gerir
+Güç seçenekleri|Power options|Energieoptionen|Energiebeheer|Options d’alimentation|Opciones de energía|Opções de energia
+Aygıt bilgileri|Device information|Geräteinformationen|Apparaatgegevens|Informations sur l’appareil|Información del dispositivo|Informações do dispositivo
+Ağ bağlantıları|Network connections|Netzwerkverbindungen|Netwerkverbindingen|Connexions réseau|Conexiones de red|Ligações de rede
+Disk yönetimi|Disk management|Datenträgerverwaltung|Schijfbeheer|Gestion des disques|Administración de discos|Gestão de discos
+Ethernet|Ethernet|Ethernet|Ethernet|Ethernet|Ethernet|Ethernet
+Tüm ayarlar|All settings|Alle Einstellungen|Alle instellingen|Tous les paramètres|Toda la configuración|Todas as definições
+Bağlanıyor…|Connecting…|Verbindung wird hergestellt…|Verbinden…|Connexion…|Conectando…|A ligar…
+Ağ güvenlik anahtarı|Network security key|Netzwerksicherheitsschlüssel|Netwerkbeveiligingssleutel|Clé de sécurité réseau|Clave de seguridad de red|Chave de segurança de rede
+Bağlantıyı kes|Disconnect|Trennen|Verbinding verbreken|Déconnecter|Desconectar|Desligar
+Bağlan|Connect|Verbinden|Verbinden|Connecter|Conectar|Ligar
+Daha fazla Wi-Fi ayarı|More Wi-Fi settings|Weitere WLAN-Einstellungen|Meer wifi-instellingen|Plus de paramètres Wi-Fi|Más opciones de Wi-Fi|Mais definições de Wi-Fi
+Hızlı ayarlar|Quick settings|Schnelleinstellungen|Snelle instellingen|Paramètres rapides|Configuración rápida|Definições rápidas
+Takvimi daralt|Collapse|Reduzieren|Samenvouwen|Réduire|Contraer|Fechar
+Takvimi genişlet|Expand|Erweitern|Uitvouwen|Développer|Expandir|Expandir
+Windows 11 kurulumu|Windows 11 setup|Windows 11 Setup|Windows 11 Setup|Installation de Windows 11|Instalación de Windows 11|Instalação do Windows 11
+Kuruluyor…|Installing…|Wird installiert…|Installeren…|Installation…|Instalando…|A instalar…
+Kaldırılıyor…|Removing…|Wird entfernt…|Verwijderen…|Suppression…|Quitando…|A remover…
+Hazır|All set|Fertig|Klaar|C’est prêt|Listo|Tudo pronto
+Kaldırıldı|Removed|Entfernt|Verwijderd|Supprimé|Quitado|Removido
+Olmadı|Something went wrong|Etwas ist schiefgelaufen|Er ging iets mis|Un problème est survenu|Algo salió mal|Algo correu mal
+KDE için Windows 11|Windows 11 for KDE|Windows 11 für KDE|Windows 11 voor KDE|Windows 11 pour KDE|Windows 11 para KDE|Windows 11 para KDE
+Birkaç saniye sürer. Görev çubuğu bir an kaybolup geri gelir.|This takes a few seconds. The taskbar will disappear for a moment.|Das dauert ein paar Sekunden. Die Taskleiste verschwindet kurz.|Dit duurt een paar seconden. De taakbalk verdwijnt even.|Cela prend quelques secondes. La barre des tâches disparaîtra un instant.|Tarda unos segundos. La barra de tareas desaparecerá un momento.|Demora alguns segundos. A barra de tarefas desaparece por um momento.
+Masaüstün artık Windows 11 gibi. Oturumu kapatman gerekmiyor.|Your desktop now looks like Windows 11. No need to log out.|Dein Desktop sieht jetzt wie Windows 11 aus. Abmelden ist nicht nötig.|Je bureaublad ziet er nu uit als Windows 11. Afmelden is niet nodig.|Votre Bureau ressemble maintenant à Windows 11. Inutile de fermer la session.|Tu escritorio ya se parece a Windows 11. No hace falta cerrar sesión.|O teu ambiente de trabalho já parece o Windows 11. Não é preciso terminar a sessão.
+KDE eski görünümüne döndü.|KDE is back to how it looked before.|KDE sieht wieder aus wie vorher.|KDE ziet er weer uit zoals voorheen.|KDE a retrouvé son apparence d’avant.|KDE vuelve a verse como antes.|O KDE voltou ao aspeto anterior.
+Başlat menüsü, görev çubuğu, hızlı ayarlar ve takvim|Start menu, taskbar, quick settings and calendar|Startmenü, Taskleiste, Schnelleinstellungen und Kalender|Startmenu, taakbalk, snelle instellingen en agenda|Menu Démarrer, barre des tâches, paramètres rapides et calendrier|Menú Inicio, barra de tareas, configuración rápida y calendario|Menu Iniciar, barra de tarefas, definições rápidas e calendário
+Pencereler, simgeler, yazı tipi, imleç ve duvar kağıdı|Windows, icons, font, cursor and wallpaper|Fenster, Symbole, Schrift, Mauszeiger und Hintergrundbild|Vensters, pictogrammen, lettertype, muisaanwijzer en achtergrond|Fenêtres, icônes, police, curseur et arrière-plan|Ventanas, iconos, fuente, cursor y fondo de pantalla|Janelas, ícones, tipo de letra, cursor e imagem de fundo
+Parola istemez; kaldırınca eski masaüstün geri gelir|No password needed; removing it brings your old desktop back|Kein Passwort nötig; beim Entfernen kommt dein alter Desktop zurück|Geen wachtwoord nodig; na verwijderen krijg je je oude bureaublad terug|Aucun mot de passe ; la suppression rétablit votre ancien Bureau|No pide contraseña; al quitarlo vuelve tu escritorio anterior|Não pede palavra-passe; ao remover, o ambiente antigo volta
+Bu masaüstünde açık pencere yok|No open windows on this desktop|Keine offenen Fenster auf diesem Desktop|Geen open vensters op dit bureaublad|Aucune fenêtre ouverte sur ce bureau|No hay ventanas abiertas en este escritorio|Nenhuma janela aberta neste ambiente de trabalho
+Masaüstü |Desktop |Desktop |Bureaublad |Bureau |Escritorio |Ambiente de trabalho 
+Açık|Clear|Klar|Helder|Dégagé|Despejado|Limpo
+Az bulutlu|Partly cloudy|Leicht bewölkt|Licht bewolkt|Peu nuageux|Poco nuboso|Pouco nublado
+Bulutlu|Cloudy|Bewölkt|Bewolkt|Nuageux|Nublado|Nublado
+Sisli|Fog|Nebel|Mist|Brouillard|Niebla|Nevoeiro
+Çisenti|Drizzle|Nieselregen|Motregen|Bruine|Llovizna|Chuvisco
+Yağmurlu|Rain|Regen|Regen|Pluie|Lluvia|Chuva
+Karlı|Snow|Schnee|Sneeuw|Neige|Nieve|Neve
+Sağanak|Showers|Schauer|Buien|Averses|Chubascos|Aguaceiros
+Kar sağanağı|Snow showers|Schneeschauer|Sneeuwbuien|Averses de neige|Chubascos de nieve|Aguaceiros de neve
+Fırtına|Storm|Gewitter|Onweer|Orage|Tormenta|Trovoada
+Diğer seçenekler|More options|Weitere Optionen|Meer opties|Plus d’options|Más opciones|Mais opções
+Öne al|Move up|Nach oben|Omhoog|Monter|Subir|Mover para cima
+Arkaya al|Move down|Nach unten|Omlaag|Descendre|Bajar|Mover para baixo
+Henüz widget yok. Sağ üstten ekleyebilirsin.|No widgets yet. Add some from the top right.|Noch keine Widgets. Oben rechts kannst du welche hinzufügen.|Nog geen widgets. Voeg ze rechtsboven toe.|Aucun widget. Ajoutez-en en haut à droite.|Aún no hay widgets. Añádelos arriba a la derecha.|Ainda não há widgets. Adiciona-os no canto superior direito.
+Şehri değiştir|Change city|Stadt ändern|Stad wijzigen|Changer de ville|Cambiar ciudad|Mudar de cidade
+Şehrini yaz, Enter'a bas. Bilgi open-meteo.com'dan gelir.|Type your city and press Enter. Data comes from open-meteo.com.|Gib deine Stadt ein und drücke Enter. Daten von open-meteo.com.|Typ je stad en druk op Enter. Gegevens van open-meteo.com.|Saisissez votre ville et appuyez sur Entrée. Données : open-meteo.com.|Escribe tu ciudad y pulsa Intro. Datos de open-meteo.com.|Escreve a tua cidade e prime Enter. Dados de open-meteo.com.
+Şehir|City|Stadt|Stad|Ville|Ciudad|Cidade
+Bulunamadı ya da internete ulaşılamadı|Not found, or no internet connection|Nicht gefunden oder keine Internetverbindung|Niet gevonden of geen internet|Introuvable, ou pas de connexion Internet|No se encontró o no hay conexión a Internet|Não encontrado ou sem ligação à Internet
+Nem %|Humidity |Luftfeuchte |Vochtigheid |Humidité |Humedad |Humidade 
+ km/sa| km/h| km/h| km/u| km/h| km/h| km/h
+Hava bilgisine şu an ulaşılamıyor. Birazdan yeniden denenecek.|Weather is not available right now. It will try again shortly.|Das Wetter ist gerade nicht verfügbar. Es wird gleich erneut versucht.|Het weer is nu niet beschikbaar. Er wordt zo opnieuw geprobeerd.|La météo n’est pas disponible. Nouvel essai dans un instant.|El tiempo no está disponible ahora. Se reintentará en breve.|A meteorologia não está disponível. Será tentado de novo em breve.
+Hava bilgisi alınıyor…|Loading weather…|Wetter wird geladen…|Weer laden…|Chargement de la météo…|Cargando el tiempo…|A carregar a meteorologia…
+ GB boş| GB free| GB frei| GB vrij| Go libres| GB libres| GB livres
+Şehirleri seç|Choose cities|Städte auswählen|Steden kiezen|Choisir des villes|Elegir ciudades|Escolher cidades
+ sa| h| Std.| u| h| h| h
+Şehir seçilmemiş|No cities chosen|Keine Städte ausgewählt|Geen steden gekozen|Aucune ville choisie|No hay ciudades elegidas|Nenhuma cidade escolhida
+Azalt|Less|Weniger|Minder|Moins|Menos|Menos
+Artır|More|Mehr|Meer|Plus|Más|Mais
+Duraklat|Pause|Anhalten|Pauzeren|Pause|Pausar|Pausa
+Sıfırla|Reset|Zurücksetzen|Opnieuw instellen|Réinitialiser|Restablecer|Repor
+Bölünemez|Cannot divide|Division nicht möglich|Kan niet delen|Division impossible|No se puede dividir|Impossível dividir
+Resimler klasöründe fotoğraf yok|No photos in your Pictures folder|Keine Fotos im Bilderordner|Geen foto's in de map Afbeeldingen|Aucune photo dans votre dossier Images|No hay fotos en la carpeta Imágenes|Não há fotografias na pasta Imagens
+Ses karıştırıcı|Volume mixer|Lautstärkemixer|Volumemixer|Mélangeur de volume|Mezclador de volumen|Misturador de volume
+Çıkış aygıtı|Output device|Ausgabegerät|Uitvoerapparaat|Périphérique de sortie|Dispositivo de salida|Dispositivo de saída
+Ses çalan uygulama yok|No app is playing sound|Keine App gibt Ton wieder|Geen app speelt geluid af|Aucune application ne produit de son|Ninguna aplicación reproduce sonido|Nenhuma aplicação está a reproduzir som
+Odaklan|Focus|Fokus|Focus|Se concentrer|Concentrarse|Foco
+Odaklanıyor|Focusing|Im Fokus|Focussen|Concentration|Concentrado|Em foco
+Odak oturumu bitti|Focus session finished|Fokussitzung beendet|Focussessie afgelopen|Session de concentration terminée|Sesión de concentración terminada|Sessão de foco terminada
+Bitir|End|Beenden|Stoppen|Terminer|Finalizar|Terminar
+ dk| min| Min.| min| min| min| min
+Güncelle|Update|Aktualisieren|Bijwerken|Mettre à jour|Actualizar|Atualizar
+Şimdi kur|Install now|Jetzt installieren|Nu installeren|Installer maintenant|Instalar ahora|Instalar agora
+Yeniden dene|Try again|Erneut versuchen|Opnieuw proberen|Réessayer|Reintentar|Tentar novamente

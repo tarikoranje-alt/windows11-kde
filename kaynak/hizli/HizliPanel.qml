@@ -7,10 +7,11 @@ Item {
     property var komut
     property var kok
     property bool agSayfasi: false
+    property bool sesSayfasi: false
     property bool gece: false
     property real parlak: -1
     property int parlakEn: 0
-    readonly property int yukseklik: agSayfasi ? 470 : 268 + (parlak >= 0 ? 44 : 0)
+    readonly property int yukseklik: agSayfasi || sesSayfasi ? 470 : 268 + (parlak >= 0 ? 44 : 0)
     signal kapat()
     focus: true
     Keys.onEscapePressed: kapat()
@@ -18,7 +19,7 @@ Item {
     readonly property string gorunum: "\"$HOME/.local/share/windows11-kde/gorunum.sh\" "
     readonly property string pmYol: komut.qdbus + "org.kde.Solid.PowerManagement /org/kde/Solid/PowerManagement/Actions/BrightnessControl org.kde.Solid.PowerManagement.Actions.BrightnessControl."
 
-    function hazirla() { forceActiveFocus(); agSayfasi = false; oku() }
+    function hazirla() { forceActiveFocus(); agSayfasi = sesSayfasi = false; oku() }
     Component.onCompleted: oku()       // parlaklık satırı ilk açılışta da baştan yerinde olsun
     function oku() {
         komut.calistir(gorunum + "durum", function (c) { p.gece = c.indexOf("gece=1") >= 0 })
@@ -45,7 +46,7 @@ Item {
     // ——— ana sayfa ———
     Item {
         anchors.fill: parent
-        visible: !p.agSayfasi
+        visible: !p.agSayfasi && !p.sesSayfasi
         Grid {
             x: 16; y: 16; columns: 3; columnSpacing: 12; rowSpacing: 8
             Repeater {
@@ -70,8 +71,10 @@ Item {
             }
         }
         Surgu { id: parlakS; visible: p.parlak >= 0; x: 16; y: 184; width: parent.width - 32; renk: p.renk; simge: "parlaklik"; deger: Math.max(0, p.parlak); onDegisti: function (d) { p.parlak = d; p.parlakHedef = d; parlakT.start() } }
-        Surgu { x: 16; y: p.parlak >= 0 ? 228 : 184; width: parent.width - 32; renk: p.renk; simge: p.kok.sesSimge; opacity: p.kok.ses ? 1 : 0.45; enabled: !!p.kok.ses
+        Surgu { x: 16; y: p.parlak >= 0 ? 228 : 184; width: parent.width - 32 - 34; renk: p.renk; simge: p.kok.sesSimge; opacity: p.kok.ses ? 1 : 0.45; enabled: !!p.kok.ses
             deger: p.kok.ses ? Math.min(1, p.kok.ses.oran) : 0; onDegisti: function (d) { p.kok.ses.ayarla(d) } onSimgeTikla: if (p.kok.ses) p.kok.ses.sus() }
+        Tus { anchors.right: parent.right; anchors.rightMargin: 12; y: p.parlak >= 0 ? 229 : 185; width: 34; height: 34; renk: p.renk; ad: p.renk.c("Ses karıştırıcı", "Volume mixer"); visible: !!p.kok.ses; onTikla: p.sesSayfasi = true
+            Kirigami.Icon { anchors.centerIn: parent; width: 12; height: 12; source: Qt.resolvedUrl("../resimler/ok-sag.svg"); isMask: true; color: p.renk.yazi } }
         Item {
             width: parent.width; height: 46; y: parent.height - height
             Rectangle { x: -8; width: parent.width + 16; height: 1; color: p.renk.cizgi }
@@ -81,6 +84,16 @@ Item {
             Tus { anchors.right: parent.right; anchors.rightMargin: 10; y: 6; width: 36; height: 36; renk: p.renk; ad: p.renk.c("Tüm ayarlar", "All settings"); onTikla: { p.komut.calistir("systemsettings || systemsettings5"); p.kapat() }
                 Kirigami.Icon { anchors.centerIn: parent; width: 18; height: 18; source: Qt.resolvedUrl("../resimler/ayar.svg"); isMask: true; color: p.renk.yazi } }
         }
+    }
+
+    // ——— ses sayfası ———
+    Item {
+        anchors.fill: parent
+        visible: p.sesSayfasi
+        Tus { x: 10; y: 10; width: 34; height: 34; renk: p.renk; ad: p.renk.c("Geri", "Back"); onTikla: p.sesSayfasi = false
+            Kirigami.Icon { anchors.centerIn: parent; width: 14; height: 14; rotation: 180; source: Qt.resolvedUrl("../resimler/ok-sag.svg"); isMask: true; color: p.renk.yazi } }
+        Yazi { x: 54; y: 10; height: 34; kalin: true; font.pixelSize: 14; text: p.renk.c("Ses", "Sound"); color: p.renk.yazi }
+        Loader { x: 10; y: 54; width: parent.width - 20; height: parent.height - 64; active: p.sesSayfasi; source: "Karistirici.qml"; onLoaded: item.renk = p.renk }
     }
 
     // ——— Wi-Fi sayfası ———
